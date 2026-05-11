@@ -1,13 +1,15 @@
+import { useQuestions } from "../context/QuizContext";
 import Options from "./Options";
 
-function Question({ questions,dispatch ,answer}) {
+function Question() {
+  const { questions, index } = useQuestions();
+  const currentQues = questions[index];
   return (
     <div>
-      <h4>{questions.question}</h4>
-     <Options questions={questions} dispatch={dispatch} answer={answer}/>
+      <h4>{currentQues.question}</h4>
+      <Options currentQues={currentQues} />
     </div>
   );
 }
 
 export default Question;
- 

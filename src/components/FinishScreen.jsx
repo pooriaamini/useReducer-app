@@ -1,4 +1,9 @@
-function FinishScreen({ point, allPoints, highScore,dispatch }) {
+import { useDerivedState, useDispatch, useQuestions } from "../context/QuizContext";
+
+function FinishScreen() {
+  const dispatch=useDispatch()
+  const {allPoints}=useDerivedState()
+  const {point, highScore}=useQuestions()
   const percentage = (point / allPoints) * 100;
   let emoji;
   if (percentage === 100) emoji = "🥇";

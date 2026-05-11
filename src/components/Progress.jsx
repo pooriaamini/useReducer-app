@@ -1,4 +1,8 @@
-function Progress({index,QuestionsNum,point,allPoints,answer}) {
+import { useDerivedState, useQuestions } from "../context/QuizContext"
+
+function Progress() {
+    const {QuestionsNum,allPoints}=useDerivedState()
+    const {index,point,answer}=useQuestions()
     return (
         <header className="progress">
             <progress max={QuestionsNum} 

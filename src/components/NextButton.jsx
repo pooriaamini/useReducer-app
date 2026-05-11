@@ -1,4 +1,9 @@
-function NextButton({ dispatch, answer, index, QuestionsNum }) {
+import { useDerivedState, useDispatch, useQuestions } from "../context/QuizContext";
+
+function NextButton() {
+  const dispatch=useDispatch()
+  const {answer, index,}=useQuestions()
+  const {QuestionsNum}=useDerivedState()
   if (answer === null) return null;
   if (index < QuestionsNum - 1)
     return (
