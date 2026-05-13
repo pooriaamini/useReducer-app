@@ -31,7 +31,7 @@ export default function App() {
         {status === "ready" && (
           <StartScreen />
         )}
-        {status === "active" && (
+        {status === "active" && ( 
           <>
             <Progress/>
             <Question/>

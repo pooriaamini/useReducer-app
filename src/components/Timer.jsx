@@ -1,5 +1,5 @@
-import { use, useEffect } from "react";
-import { useDispatch, useQuestions } from "../context/QuizContext";
+import {useEffect} from "react";
+import {useDispatch,useQuestions} from "../context/QuizContext";
 
 function Timer() {
   const {secondsRemaining}=useQuestions()
